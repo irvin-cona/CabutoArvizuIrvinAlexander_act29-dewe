@@ -1,0 +1,29 @@
+body
+{
+font-family:"Times New Roman";
+background-color: #fff;
+text-align:left;
+}
+header
+{
+padding:7px;
+border-radius: 20px;
+}
+nav ul 
+{
+list-style-type: none;
+display: flex; 
+justify-content: center;  
+align-items: center;
+gap: 60px;
+background: pink;
+height: 60px;
+font-size:20px;
+}
+
+nav li a
+{ 
+display: inline;
+text-decoration: none;
+color:#000;
+}
